@@ -2056,7 +2056,7 @@ em {
 }
 .start-num {
   display: block;
-  font-family: var(--deva);
+  font-family: var(--serif);
   font-size: 3.6rem;
   line-height: 1;
   color: var(--gold-2);
@@ -2159,6 +2159,8 @@ em {
 }
 .closing-hi {
   margin-top: 20px;
+  font-family: var(--serif);
+  font-style: italic;
   font-size: clamp(1.3rem, 2vw, 1.7rem);
   color: var(--gold-2);
 }

@@ -2,7 +2,6 @@ import "@fontsource/cormorant-garamond/500.css";
 import "@fontsource/cormorant-garamond/500-italic.css";
 import "@fontsource/cormorant-garamond/600.css";
 import "@fontsource/cormorant-garamond/600-italic.css";
-import "@fontsource/tiro-devanagari-hindi/400.css";
 import "@fontsource-variable/inter-tight/wght.css";
 import "./styles.css";
 
